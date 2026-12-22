@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><title>Family tree</title>
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#12376b;color:#fff;font:18px/1.5 system-ui,sans-serif}p{max-width:34ch;padding:24px;text-align:center}</style></head>
+<body><p id="msg" role="status">Opening the family tree…</p>
+<script>
+// The page is encrypted. Its key is the part of the link after #, which browsers never send to the server.
+(async()=>{
+  const say=t=>document.getElementById('msg').textContent=t;
+  const k=location.hash.slice(1);
+  if(!k)return say('This page only opens with the full family link. Please ask whoever shared it with you to send it again.');
+  let buf;
+  try{const r=await fetch('page.bin',{cache:'no-cache'});if(!r.ok)throw 0;buf=await r.arrayBuffer()}
+  catch{return say('The page could not load. Check your connection and refresh.')}
+  if(!self.DecompressionStream)return say('This browser is too old to open the page. Please update it, or try another one.');
+  try{
+    const raw=Uint8Array.from(atob(k.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0));
+    const key=await crypto.subtle.importKey('raw',raw,'AES-GCM',false,['decrypt']);
+    const gz=await crypto.subtle.decrypt({name:'AES-GCM',iv:buf.slice(0,12)},key,buf.slice(12));
+    const html=await new Response(new Blob([gz]).stream().pipeThrough(new DecompressionStream('gzip'))).text();
+    document.open();document.write(html);document.close();
+  }catch{say('That link is not complete. Please copy the whole link, including everything after the # sign.')}
+})();
+addEventListener('hashchange',()=>location.reload());
+</script></body></html>
