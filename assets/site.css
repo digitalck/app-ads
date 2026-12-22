@@ -94,5 +94,5 @@ footer div{display:flex;flex-wrap:wrap;gap:0 28px}
 .policy tr>:nth-child(1){width:34%}.policy tr>:nth-child(3){width:19%;text-align:center}
 .policy table+p,.policy table+div{margin-top:20px}
 .termly{margin-top:40px}
-@media(max-width:600px){.for{padding-inline:20px}.shots{height:540px;padding-top:40px}.shots .phone{width:68vw;border-radius:46px;padding:8px}.shots .phone img{border-radius:38px 38px 0 0}.policy{padding-inline:20px}.policy table{font-size:13px}.policy td,.policy th{padding:8px 6px}}
+@media(max-width:600px){.for{padding-inline:20px}.shots{height:calc(40px + 120vw);padding-top:40px}.shots .phone{width:68vw;border-radius:46px;padding:8px}.shots .phone img{border-radius:38px 38px 0 0}.policy{padding-inline:20px}.policy table{font-size:13px}.policy td,.policy th{padding:8px 6px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
