@@ -3,6 +3,7 @@
 /* one tint per app */
 .picaxe{background:#cfeee7;color:#0b2b26}
 .plus5{background:#ffd9d6;color:#3d100e}
+.pokekeys{background:#dfe0fb;color:#1b1a4d}
 
 *{box-sizing:border-box;min-width:0}
 html{-webkit-text-size-adjust:100%;scroll-padding-top:20px}
@@ -81,6 +82,10 @@ footer div{display:flex;flex-wrap:wrap;gap:0 28px}
 .help{background:#f2f3f5;border-radius:36px;padding:clamp(28px,4vw,56px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:28px 48px}
 .help h3{font-size:22px;letter-spacing:-.03em;margin-bottom:8px}.help p{color:var(--mute)}.help a{color:var(--ink);font-weight:500;display:inline-block;padding-block:4px}
 
+.shots.pokekeys{height:570px}
+.keys{flex:none;width:380px;display:grid;gap:18px;scroll-snap-align:start}.keys img{width:100%;border-radius:24px}
+.legal{margin-top:22px;font-size:14px;color:var(--mute);max-width:80ch}
+
 /* policies */
 .policy{max-width:808px;margin:0 auto;padding:22px 24px 72px;overflow-wrap:break-word}
 .for{display:flex;align-items:center;gap:14px;max-width:808px;margin:0 auto;padding:30px 24px 0;font-weight:600;font-size:19px}.for a{line-height:44px}
@@ -94,5 +99,5 @@ footer div{display:flex;flex-wrap:wrap;gap:0 28px}
 .policy tr>:nth-child(1){width:34%}.policy tr>:nth-child(3){width:19%;text-align:center}
 .policy table+p,.policy table+div{margin-top:20px}
 .termly{margin-top:40px}
-@media(max-width:600px){.for{padding-inline:20px}.shots{height:calc(40px + 120vw);padding-top:40px}.shots .phone{width:68vw;border-radius:46px;padding:8px}.shots .phone img{border-radius:38px 38px 0 0}.policy{padding-inline:20px}.policy table{font-size:13px}.policy td,.policy th{padding:8px 6px}}
+@media(max-width:600px){.keys{width:74vw}.shots.pokekeys{height:calc(40px + 106vw)}.for{padding-inline:20px}.shots{height:calc(40px + 120vw);padding-top:40px}.shots .phone{width:68vw;border-radius:46px;padding:8px}.shots .phone img{border-radius:38px 38px 0 0}.policy{padding-inline:20px}.policy table{font-size:13px}.policy td,.policy th{padding:8px 6px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
