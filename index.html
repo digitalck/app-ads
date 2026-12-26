@@ -2,33 +2,55 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Coconut Dreams</title>
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Coconut Dreams makes small apps for iPhone and iPad, including PicAxe, a daily photo cleaner, Plus 5, a quick strategy game, and PokeKeys, a companion keyboard.">
+<title>Coconut Dreams: meet your next favorite iPhone app</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="iPhone apps you’ll keep coming back to. Relive and clean out your camera roll with PicAxe, outsmart a friend or the AI in Plus 5, and see how good your Pokémon GO catches are with PokeKeys.">
 <link rel="canonical" href="https://coconutdreams.dev/">
-<meta property="og:title" content="Coconut Dreams">
-<meta property="og:description" content="Coconut Dreams makes small apps for iPhone and iPad, including PicAxe, a daily photo cleaner, Plus 5, a quick strategy game, and PokeKeys, a companion keyboard.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Coconut Dreams">
+<meta property="og:title" content="Coconut Dreams: meet your next favorite iPhone app">
+<meta property="og:description" content="iPhone apps you’ll keep coming back to. Relive and clean out your camera roll with PicAxe, outsmart a friend or the AI in Plus 5, and see how good your Pokémon GO catches are with PokeKeys.">
 <meta property="og:url" content="https://coconutdreams.dev/">
+<meta property="og:image" content="https://coconutdreams.dev/assets/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
-<link rel="preload" href="assets/geist.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/app.css">
+<noscript><style>.rise{opacity:1;transform:none}</style></noscript>
+<style>
+#hero{position:relative;height:calc(100svh - 56px);min-height:620px;max-height:1000px;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:clamp(24px,4vw,70px);padding:0 clamp(18px,5.4vw,96px);transition:background .5s;background:#eef4f1}
+#hero[data-on=plus5]{background:#fbf5e4}#hero[data-on=pokekeys]{background:#ededfa}
+.intro{align-self:center;padding:28px 0}.intro .sub{margin-top:18px}
+.pick{list-style:none;margin:clamp(24px,3.4vh,40px) 0 0;padding:0;max-width:600px}
+.pick li{position:relative;border-radius:22px;transition:background .3s}.pick li.on{background:#fff;box-shadow:0 14px 34px -22px rgba(0,0,0,.35)}
+.pick button{appearance:none;border:0;background:none;width:100%;display:grid;grid-template-columns:58px 1fr;gap:0 16px;align-items:center;text-align:left;padding:13px 16px;cursor:pointer;border-radius:22px}
+.pick img{width:58px;height:58px;border-radius:14px}.pick b{display:block;font-size:22px;letter-spacing:-.025em;line-height:1.2}.pick span{color:var(--mute);font-size:17px;line-height:1.35;display:block}
+.pick .go{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s}.pick .go>div{overflow:hidden;visibility:hidden}.pick .on .go{grid-template-rows:1fr}.pick .on .go>div{visibility:visible}.pick .acts{padding:2px 16px 16px 90px}.pick .get,.pick .more{min-height:44px;font-size:16px;padding:0 18px}
+.now{display:none}.stage{position:relative;align-self:end;height:92%;}.stage>div{position:absolute;left:50%;top:0;width:min(100%,430px);transform:translate(-50%,0);transition:transform .6s cubic-bezier(.2,.8,.2,1),opacity .35s}.stage>div:not(.on){transform:translate(-50%,16%);opacity:0;pointer-events:none}
+@media(max-width:860px){#hero{grid-template-columns:1fr;grid-template-rows:auto 1fr;height:auto;max-height:none;gap:0;padding:0 18px}.intro{padding:26px 0 8px}.intro .sub{margin-top:10px;font-size:19px}.wide,.pick span,.pick .go{display:none}.pick{margin-top:16px;max-width:none;display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.pick button{grid-template-columns:1fr;justify-items:center;text-align:center;gap:6px;padding:10px 4px 9px}.pick li{border-radius:18px}.pick img{width:50px;height:50px;border-radius:12px}.pick b{font-size:16px}.now{display:block;text-align:center;margin-top:14px}.now p{font-size:18px;line-height:1.35;color:var(--ink);text-wrap:balance;min-height:2.7em;display:grid;place-items:center}.now .acts{justify-content:center;margin-top:8px}.now .get,.now .more{min-height:46px;padding:0 20px;font-size:16px}.stage{height:clamp(400px,64svh,520px);margin-top:18px}.stage>div{width:min(74vw,300px)}.stage{overflow:hidden}#d-pokekeys{top:max(-66vw,-268px)!important}#d-pokekeys .say{top:49%}}
+@media(min-width:600px) and (max-width:860px){.stage{height:clamp(420px,calc(100svh - 500px),760px)}.stage>div{width:360px}#d-pokekeys{top:0!important}#d-pokekeys .say{top:44%}}
+</style>
 </head>
-<body>
+<body class="home">
 <a class="skip" href="#main">Skip to content</a>
-<header class="wrap top"><a class="brand" href="index.html"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="10.6" fill="none" stroke="currentColor" stroke-width="4.8"/></svg><span>Coconut Dreams</span></a><nav aria-label="Main"><a href="apps.html">Apps</a><a href="support.html">Support</a></nav></header>
+<header class="nav"><a class="brand" href="index.html" aria-label="Coconut Dreams home"><svg width="24" height="24" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="10.6" fill="none" stroke="currentColor" stroke-width="4.8"/></svg><span>Coconut Dreams</span></a><nav aria-label="Apps"><a href="picaxe.html">PicAxe</a><a href="plus5.html">Plus 5</a><a href="pokekeys.html">PokeKeys</a></nav></header>
 <main id="main">
-<section class="wrap intro"><h1>Got a minute?</h1><p>Clear a day of old photos, or learn a new strategy game. We make small apps that are quick to pick up.</p></section>
-<section aria-label="Featured apps">
-<div class="track" id="track" tabindex="0" role="region" aria-label="Featured apps, scroll sideways">
-<article class="slide picaxe"><div class="say"><img class="icon" src="assets/picaxe-icon.png" width="72" height="72" alt=""><h2><a href="picaxe.html">PicAxe</a></h2><p>Clean out your camera roll, one day at a time.</p><div class="acts"><a class="btn" href="https://apps.apple.com/us/app/picaxe-daily-photo-cleaner/id6743636289">Get PicAxe</a><a href="picaxe.html">Learn more</a></div></div><div class="show"><div class="phone"><img src="assets/picaxe-day.jpg" width="720" height="1443" alt="PicAxe showing a photo from June 10, 2022, with Delete, Sort and Skip buttons"></div></div></article>
-<article class="slide plus5"><div class="say"><img class="icon" src="assets/plus5-icon.png" width="72" height="72" alt=""><h2><a href="plus5.html">Plus 5</a></h2><p>Stamp a plus, lock five in a line, beat your friends.</p><div class="acts"><a class="btn" href="https://apps.apple.com/us/app/plus-5-quick-strategy-game/id6827362224">Get Plus 5</a><a href="plus5.html">Learn more</a></div></div><div class="show"><div class="phone"><img src="assets/plus5-board.jpg" width="720" height="1550" alt="A Plus 5 game in progress on the five by five board"></div></div></article>
-<article class="slide pokekeys"><div class="say"><img class="icon" src="assets/pokekeys-icon.png" width="72" height="72" alt=""><h2><a href="pokekeys.html">PokeKeys</a></h2><p>A keyboard that checks your Pokémon GO catches while you play.</p><div class="acts"><a class="btn" href="https://apps.apple.com/us/app/pokekeys/id1335234519">Get PokeKeys</a><a href="pokekeys.html">Learn more</a></div></div><div class="show"><div class="phone"><img src="assets/pokekeys-layout.jpg" width="720" height="1235" alt="The PokeKeys numeric keyboard layout settings"></div></div></article>
-</div>
-<div class="wrap ctl"><p id="place" aria-live="polite">1 of 3</p><div><button type="button" id="prev" aria-label="Previous app"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 4L6.5 10L12.5 16"/></svg></button><button type="button" id="next" aria-label="Next app"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M7.5 4L13.5 10L7.5 16"/></svg></button></div></div>
-</section>
-<section class="wrap cols"><div><h2>Need a hand?</h2><p>Email <a href="mailto:coconutdreamstx@gmail.com">coconutdreamstx@gmail.com</a></p></div><div><h2>Privacy</h2><p>Each app has its own policy, linked from its page. <a href="privacy.html">See them all</a></p></div></section>
-</main>
-<footer class="wrap"><span>© 2026 Coconut Dreams</span><div><a href="apps.html">Apps</a><a href="support.html">Support</a><a href="privacy.html">Privacy policies</a></div></footer>
-<script src="assets/carousel.js"></script>
+<section id="hero" data-on="picaxe"><div class="intro"><h1 class="xl">Meet your next favorite app.</h1><p class="sub">Coconut Dreams makes iPhone apps you’ll keep coming back to. <span class="wide">Pick one and see why.</span></p>
+<ul class="pick"><li data-app="picaxe" class=on><button type="button" aria-expanded="true"><img src="assets/picaxe-icon.png" alt=""><div><b>PicAxe</b><span>Relive your best photos. Clear out the clutter.</span></div></button><div class="go"><div><div class="acts"><a class="get" href="picaxe.html">See how it works</a><a class="more" href="https://apps.apple.com/us/app/picaxe-daily-photo-cleaner/id6743636289">Get PicAxe</a></div></div></div></li><li data-app="plus5"><button type="button" aria-expanded="false"><img src="assets/plus5-icon.png" alt=""><div><b>Plus 5</b><span>The strategy game where one move changes everything.</span></div></button><div class="go"><div><div class="acts"><a class="get" href="plus5.html">See how it works</a><a class="more" href="https://apps.apple.com/us/app/plus-5-quick-strategy-game/id6827362224">Get Plus 5</a></div></div></div></li><li data-app="pokekeys"><button type="button" aria-expanded="false"><img src="assets/pokekeys-icon.png" alt=""><div><b>PokeKeys</b><span>See how good your Pokémon GO catch really is.</span></div></button><div class="go"><div><div class="acts"><a class="get" href="pokekeys.html">See how it works</a><a class="more" href="https://apps.apple.com/us/app/pokekeys/id1335234519">Get PokeKeys</a></div></div></div></li></ul><div class="now"></div></div>
+<div class="stage"><div class="on" id="d-picaxe"></div><div id="d-plus5"></div><div id="d-pokekeys"></div></div></section></main>
+<footer id="help"><span>© 2026 Coconut Dreams</span><a href="support.html">Help</a><a href="privacy.html">Privacy</a><small>PokéKeys is a third-party app made by fans. It isn’t affiliated with the Pokémon brand, Niantic, Pokémon GO, Nintendo or The Pokémon Company. Pokémon is a trademark of Nintendo.</small></footer>
+<script src="assets/app.js"></script>
+<script>
+const IDS = ['picaxe', 'plus5', 'pokekeys'], hero = $('#hero'), secs = [9, 8.5, 7]; let on = 0, held = false;
+const runs = [picaxe, plus5, pokekeys].map((f, i) => play(f($('#d-' + IDS[i])), secs[i], () => held ? runs[i].start() : show((i + 1) % 3)));
+function show(i) { runs[on].stop(); on = i; hero.dataset.on = IDS[i]; $$('.pick li').forEach((l, j) => { l.classList.toggle('on', j === i); $('button', l).setAttribute('aria-expanded', j === i); }); IDS.forEach((d, j) => $('#d-' + d).classList.toggle('on', j === i)); now(i); runs[i].start(); }
+function now(i) { const l = $$('.pick li')[i], n = $('.now'); n.innerHTML = '<p>' + $('span', l).textContent + '</p>'; n.append($('.acts', l).cloneNode(true)); }
+now(0);
+$$('.pick button').forEach((b, i) => b.addEventListener('click', () => { held = true; show(i); }));
+whenSeen(hero, s => s ? runs[on].start() : runs[on].stop(), .15);
+// Swipe the phone to change apps.
+const stage = $('.stage'); let sx = 0, sy = 0;
+stage.addEventListener('touchstart', e => { sx = e.touches[0].clientX; sy = e.touches[0].clientY; }, { passive: true });
+stage.addEventListener('touchend', e => { const x = e.changedTouches[0].clientX - sx, y = e.changedTouches[0].clientY - sy; if (Math.abs(x) > 40 && Math.abs(x) > Math.abs(y) * 1.4) { held = true; show((on + (x < 0 ? 1 : 2)) % 3); } }, { passive: true });
+</script>
 </body>
 </html>

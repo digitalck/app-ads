@@ -2,27 +2,48 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>PokeKeys | Coconut Dreams</title>
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="PokeKeys is a companion keyboard for Pokémon GO players, with IV and PvP checks built in.">
+<title>PokeKeys: a keyboard for Pokémon GO</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="PokeKeys is a keyboard for Pokémon GO. Check IVs, see PvP rankings and name your catches without leaving the game.">
 <link rel="canonical" href="https://coconutdreams.dev/pokekeys">
-<meta property="og:title" content="PokeKeys | Coconut Dreams">
-<meta property="og:description" content="PokeKeys is a companion keyboard for Pokémon GO players, with IV and PvP checks built in.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Coconut Dreams">
+<meta property="og:title" content="PokeKeys: a keyboard for Pokémon GO">
+<meta property="og:description" content="PokeKeys is a keyboard for Pokémon GO. Check IVs, see PvP rankings and name your catches without leaving the game.">
 <meta property="og:url" content="https://coconutdreams.dev/pokekeys">
+<meta property="og:image" content="https://coconutdreams.dev/assets/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
-<link rel="preload" href="assets/geist.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/app.css">
+<noscript><style>.rise{opacity:1;transform:none}</style></noscript>
+<style>
+.steps .view{display:grid;grid-template-columns:1fr minmax(0,390px) 1fr;align-items:center;gap:24px;padding:56px clamp(20px,5vw,90px) 0}.steps .view>.hold{grid-column:2;grid-row:1;width:min(100%,calc((100svh - 110px)*.49));margin:auto}
+.step{grid-row:1;opacity:0;transform:translateY(14px);transition:opacity .28s,transform .28s;max-width:440px}.step.on{opacity:1;transform:none}.step .sub{margin-top:12px}.step.l{grid-column:1;text-align:right;justify-self:end}.step.r{grid-column:3}
+.facts{max-width:1120px;margin:auto;padding:clamp(70px,9vw,140px) 22px;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:34px 48px}.facts p{color:var(--mute)}.facts strong{display:block;color:var(--ink);font-size:26px;letter-spacing:-.025em;line-height:1.15;margin-bottom:6px}
+.duo{background:var(--pale);display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(30px,6vw,100px);padding:clamp(60px,7vw,110px) clamp(20px,7vw,130px) 0;overflow:hidden}.duo .txt{padding-bottom:clamp(60px,7vw,110px)}.duo .sub{margin:14px 0 24px}.duo .phone{max-width:400px;margin:0 auto -34%}.duo .scr img{left:0;top:0;width:100%}
+.close{text-align:center;padding:clamp(80px,10vw,150px) 20px;display:flex;flex-direction:column;align-items:center;gap:18px}
+.also{border-top:1px solid #e3e3e7;display:grid;grid-template-columns:1fr 1fr}.also a{display:flex;align-items:center;gap:16px;padding:26px clamp(18px,3vw,44px);text-decoration:none}.also a+a{border-left:1px solid #e3e3e7}.also img{width:56px;height:56px;border-radius:13px}.also b{display:block;letter-spacing:-.02em}.also span{color:var(--mute);font-size:16px;line-height:1.3;display:block}
+@media(max-width:860px){.steps .view{grid-template-columns:1fr;grid-template-rows:auto 1fr;align-items:start;padding-top:74px;gap:18px}.steps .view>.hold{grid-column:1;grid-row:2;width:min(78vw,330px,calc((100svh - 250px)*.49));margin:0 auto}.step.l,.step.r{grid-column:1;grid-row:1;text-align:center;justify-self:center}.step .sub{margin-top:6px;font-size:19px}.duo{grid-template-columns:1fr;text-align:center;gap:0}.duo .acts{justify-content:center}.duo .txt{padding-bottom:36px}.duo .phone{width:74vw;max-width:320px}.also{grid-template-columns:1fr}.also a+a{border-left:0;border-top:1px solid #e3e3e7}}
+
+.top{text-align:center;padding:clamp(40px,6vw,84px) 20px 0;display:flex;flex-direction:column;align-items:center;gap:16px;overflow:hidden;min-height:calc(100svh - 56px)}.top .xl{font-size:clamp(48px,8vw,116px)}.kbs{width:min(820px,96vw);margin-top:auto;padding-top:clamp(26px,4vh,50px)}.kbs img{width:100%;border-radius:34px 34px 0 0;box-shadow:0 0 80px -24px rgba(40,42,120,.55)}
+.steps{background:#ededfa}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="wrap top"><a class="brand" href="index.html"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="10.6" fill="none" stroke="currentColor" stroke-width="4.8"/></svg><span>Coconut Dreams</span></a><nav aria-label="Main"><a href="apps.html" aria-current="page">Apps</a><a href="support.html">Support</a></nav></header>
+<header class="nav"><a class="brand" href="index.html" aria-label="Coconut Dreams home"><svg width="24" height="24" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="10.6" fill="none" stroke="currentColor" stroke-width="4.8"/></svg><span>Coconut Dreams</span></a><nav aria-label="Apps"><a href="picaxe.html">PicAxe</a><a href="plus5.html">Plus 5</a><a href="pokekeys.html" aria-current=page>PokeKeys</a></nav></header>
 <main id="main">
-<section class="apphead"><img class="icon" src="assets/pokekeys-icon.png" width="104" height="104" alt=""><h1>PokeKeys</h1><p class="line">A keyboard that checks your Pokémon GO catches while you play.</p><a class="btn big" href="https://apps.apple.com/us/app/pokekeys/id1335234519">Get PokeKeys</a><p class="facts">Free for iPhone. Requires iOS 17 or later.</p></section>
-<section class="wrap" aria-label="Screenshots"><div class="shots pokekeys" tabindex="0" role="region" aria-label="PokeKeys screenshots, scroll sideways"><div class="phone"><img src="assets/pokekeys-layout.jpg" width="720" height="1235" alt="The numeric keyboard layout settings"></div><div class="keys"><img src="assets/pokekeys-iv.jpg" width="840" height="448" alt="An IV check showing an 82% overall ranking"><img src="assets/pokekeys-numbers.jpg" width="840" height="538" alt="The numeric layout with circled numbers"></div><div class="phone"><img src="assets/pokekeys-symbols.jpg" width="720" height="1235" alt="Picking symbols for a custom layout"></div></div></section>
-<section class="wrap feats"><div><h2>Check IVs as you play</h2><p>The live checker reads your screen as you swipe between Pokémon, with no screenshots to manage.</p></div><div><h2>See how it ranks in PvP</h2><p>The PvP analyzer is built into the IV check, so you know what’s worth powering up.</p></div><div><h2>Names that tell you more</h2><p>Turn a result into a nickname in a tap, using the symbols the game supports.</p></div><div><h2>Find what you need faster</h2><p>Build searches for raid counters, perfect IVs and Pokémon you’ve already scanned.</p></div></section>
+<section class="top"><h1 class="xl">Is it any good? Ask your keyboard.</h1><p class="sub">PokeKeys shows you how good your Pokémon GO catch is without leaving the game.</p><div class="acts"><a class="get" href="https://apps.apple.com/us/app/pokekeys/id1335234519">Get PokeKeys</a></div><div class="kbs"><img src="assets/p/kb-iv.jpg" alt="A PokeKeys check showing an 82% overall ranking"></div></section>
+<section class="pin steps" id="steps" style="height:330vh"><div class="view"><div class="step l"><h2 class="md">Your keyboard, upgraded.</h2><p class="sub">Letters and numbers, with shortcuts for Pokémon GO.</p></div><div class="step r"><h2 class="md">It checks your catch.</h2><p class="sub">See its IVs and how it ranks, right where you type.</p></div><div class="step l"><h2 class="md">It names it, too.</h2><p class="sub">Circled numbers, stars and symbols the game supports.</p></div><div class="hold"><div id="demo"></div></div></div></section>
+<section class="facts"><p class="rise"><strong>Check as you swipe.</strong>The live checker reads your screen, with no screenshots to manage.</p><p class="rise"><strong>PvP built in.</strong>See how it ranks before you power it up.</p><p class="rise"><strong>Free. Private.</strong>It doesn’t collect what you type.</p></section>
+<section class="duo"><div class="txt"><h2 class="md">Every symbol you’d want.</h2><p class="sub">Build your own layouts from stars, arrows, shapes and more.</p><div class="acts"><a class="get" href="https://apps.apple.com/us/app/pokekeys/id1335234519">Get PokeKeys</a></div></div><div class="phone"><div class="scr" style="background:#fff"><img src="assets/p/pokekeys-symbols.jpg" alt="Picking symbols for a custom keyboard layout"></div></div></section>
+<section class="close"><h2 class="lg">Know before you power up.</h2><p class="sub">Free for iPhone. Requires iOS 17 or later. Created and published by Victor Pavlychko, modernized by Coconut Dreams.</p><div class="acts"><a class="get" href="https://apps.apple.com/us/app/pokekeys/id1335234519">Get PokeKeys</a></div></section><section class="also" aria-label="More apps"><a href="picaxe.html"><img src="assets/picaxe-icon.png" alt=""><div><b>PicAxe</b><span>Relive your best photos. Clear out the clutter.</span></div></a><a href="plus5.html"><img src="assets/plus5-icon.png" alt=""><div><b>Plus 5</b><span>The strategy game where one move changes everything.</span></div></a></section></main>
+<footer id="help"><span>© 2026 Coconut Dreams</span><a href="support.html#pokekeys">PokeKeys help</a><a href="https://docs.google.com/forms/d/e/1FAIpQLSdqrU9zWmx0rCnSw84zchf0EG5MLgLGIrXh-k7OvV2m1J6uag/viewform">PokeKeys privacy</a><small>PokéKeys is a third-party app made by fans. It isn’t affiliated with the Pokémon brand, Niantic, Pokémon GO, Nintendo or The Pokémon Company. Pokémon is a trademark of Nintendo.</small></footer>
+<script src="assets/app.js"></script>
+<script>
+function steps(sec, demo) { const e = $$('.step', sec); if (calm) { demo.draw(demo.len - .05); } onScroll(() => { const p = progress(sec), t = Math.min(p * 1.02, .999) * demo.len; if (!calm) demo.draw(t); e.forEach((s, i) => s.classList.toggle('on', i === Math.floor(p >= 1 ? demo.len - 1 : t))); }); }
 
-<section class="wrap" id="help"><div class="help"><div><h3>Who makes it</h3><p>Created and published by Victor Pavlychko. Modernized for current iPhones by Coconut Dreams.</p></div><div><h3>Full Access</h3><p>The keyboard needs Full Access to paste and read your settings. It doesn’t collect what you type.</p></div><div><h3>Help and privacy</h3><p>Email <a href="mailto:coconutdreamstx@gmail.com?subject=PokeKeys%20support">coconutdreamstx@gmail.com</a></p><p><a href="https://docs.google.com/forms/d/e/1FAIpQLSdqrU9zWmx0rCnSw84zchf0EG5MLgLGIrXh-k7OvV2m1J6uag/viewform">PokeKeys privacy policy</a></p></div></div><p class="legal">PokéKeys is a third-party app made by fans. It isn’t affiliated with the Pokémon brand, Niantic, Pokémon GO, Nintendo or The Pokémon Company. Pokémon is a trademark of Nintendo.</p></section>
-</main>
-<footer class="wrap"><span>© 2026 Coconut Dreams</span><div><a href="apps.html">Apps</a><a href="support.html">Support</a><a href="privacy.html">Privacy policies</a></div></footer>
+steps($('#steps'), pokekeys($('#demo')));
+</script>
 </body>
 </html>
