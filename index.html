@@ -12,13 +12,18 @@
 <meta property="og:description" content="Clean up your camera roll one day at a time with PicAxe, outsmart a friend or the AI in Plus 5, and check your Pokémon GO catches from your keyboard with PokeKeys.">
 <meta property="og:url" content="https://coconutdreams.dev/">
 <meta property="og:image" content="https://coconutdreams.dev/assets/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Coconut Dreams: PicAxe, Plus 5 and PokeKeys for iPhone">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Coconut Dreams", "alternateName": "Coconut Dreams iPhone apps", "url": "https://coconutdreams.dev/", "publisher": {"@type": "Organization", "name": "Coconut Dreams", "url": "https://coconutdreams.dev/"}}</script>
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/touch-icon.png">
+<meta name="theme-color" content="#ffffff">
 <link rel="stylesheet" href="assets/app.css">
 <noscript><style>.rise{opacity:1;transform:none}</style></noscript>
 <style>
-#hero{position:relative;height:calc(100svh - 56px);min-height:620px;max-height:1000px;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:clamp(24px,4vw,70px);padding:0 clamp(18px,5.4vw,96px);transition:background .5s;background:#eef4f1}
+#hero{position:relative;height:calc(100svh - 56px);min-height:620px;max-height:1000px;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:clamp(24px,4vw,70px);padding:0 clamp(18px,5.4vw,96px);transition:background .5s;background:#eef4f1}#d-plus5{--shade:96,72,14}#d-pokekeys{--shade:40,42,120}.stage{--shade:28,66,54}
 #hero[data-on=plus5]{background:#fbf5e4}#hero[data-on=pokekeys]{background:#ededfa}
 .intro{align-self:center;padding:28px 0}.intro .sub{margin-top:18px}
 .pick{list-style:none;margin:clamp(24px,3.4vh,40px) 0 0;padding:0;max-width:600px}
@@ -27,7 +32,7 @@
 .pick img{width:58px;height:58px;border-radius:14px}.pick b{display:block;font-size:22px;letter-spacing:-.025em;line-height:1.2}.pick span{color:var(--mute);font-size:17px;line-height:1.35;display:block}
 .pick .go{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s}.pick .go>div{overflow:hidden;visibility:hidden}.pick .on .go{grid-template-rows:1fr}.pick .on .go>div{visibility:visible}.pick .acts{padding:2px 16px 16px 90px}.pick .get,.pick .more{min-height:44px;font-size:16px;padding:0 18px}
 .hush{position:absolute;right:clamp(12px,2vw,28px);bottom:clamp(12px,2vw,24px);z-index:3;width:44px;height:44px;border:0;border-radius:50%;background:rgba(255,255,255,.88);cursor:pointer;display:grid;place-items:center;box-shadow:0 2px 10px rgba(0,0,0,.14)}.hush::before{content:"";width:12px;height:14px;box-sizing:border-box;border:solid var(--ink);border-width:0 4px}.hush.off::before{border:0;width:0;height:0;border-left:13px solid var(--ink);border-top:8px solid transparent;border-bottom:8px solid transparent;margin-left:4px}@media(prefers-reduced-motion:reduce){.hush{display:none}}
-.now{display:none}.stage{position:relative;align-self:end;height:92%;}.stage>div{position:absolute;left:50%;top:0;width:min(100%,430px);transform:translate(-50%,0);transition:transform .6s cubic-bezier(.2,.8,.2,1),opacity .35s}.stage>div:not(.on){transform:translate(-50%,16%);opacity:0;pointer-events:none}
+.pick button{transition:background .18s;-webkit-tap-highlight-color:transparent}@media(hover:hover){.pick li:not(.on) button:hover{background:rgba(255,255,255,.55)}.hush:hover{background:#fff}}.pick li:not(.on) button:active{background:rgba(255,255,255,.75)}.hush{transition:background .18s,transform .12s}.hush:active{transform:scale(.94)}.intro h1{font-size:clamp(46px,6.8vw,104px)}.now{display:none}.stage{position:relative;align-self:end;height:92%;}.stage>div{position:absolute;left:50%;top:0;width:min(100%,430px);transform:translate(-50%,0);transition:transform .6s cubic-bezier(.2,.8,.2,1),opacity .35s}.stage>div:not(.on){transform:translate(-50%,16%);opacity:0;pointer-events:none}
 @media(max-width:860px){#hero{grid-template-columns:1fr;grid-template-rows:auto 1fr;height:auto;max-height:none;gap:0;padding:0 18px}.intro{padding:26px 0 8px}.intro .sub{margin-top:10px;font-size:19px}.wide,.pick span,.pick .go{display:none}.pick{margin-top:16px;max-width:none;display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.pick button{grid-template-columns:1fr;justify-items:center;text-align:center;gap:6px;padding:10px 4px 9px}.pick li{border-radius:18px}.pick img{width:50px;height:50px;border-radius:12px}.pick b{font-size:16px}.now{display:block;text-align:center;margin-top:14px}.now p{font-size:18px;line-height:1.35;color:var(--ink);text-wrap:balance;min-height:2.7em;display:grid;place-items:center}.now .acts{justify-content:center;margin-top:8px}.now .get,.now .more{min-height:46px;padding:0 20px;font-size:16px}.stage{height:clamp(400px,64svh,520px);margin-top:18px}.stage>div{width:min(74vw,300px)}.stage{overflow:hidden}#d-pokekeys{top:max(-66vw,-268px)!important}#d-pokekeys .say{top:49%}}
 @media(min-width:600px) and (max-width:860px){.stage{height:clamp(420px,calc(100svh - 500px),760px)}.stage>div{width:360px}#d-pokekeys{top:0!important}#d-pokekeys .say{top:44%}}
 </style>

@@ -3,7 +3,7 @@
 *{box-sizing:border-box;min-width:0}html{-webkit-text-size-adjust:100%}
 body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.5 -apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
 h1,h2,h3,p,ul{margin:0}h1,h2,h3{font-weight:700;line-height:1.05;text-wrap:balance}img{display:block;max-width:100%;height:auto}a{color:inherit;text-underline-offset:3px}
-a:focus-visible{outline:3px solid #2f7bff;outline-offset:3px}.icon{border-radius:23.5%;flex:none}.wrap{padding-inline:clamp(18px,3vw,44px)}
+a:focus-visible{outline:3px solid #2f7bff;outline-offset:3px;border-radius:6px}.icon{border-radius:23.5%;flex:none}.wrap{padding-inline:clamp(18px,3vw,44px)}
 .skip{position:absolute;left:-9999px;z-index:9}.skip:focus{left:12px;top:12px;background:#fff;padding:10px 14px}
 .top{display:flex;align-items:center;justify-content:space-between;gap:14px;height:56px}.brand{display:flex;align-items:center;gap:9px;min-height:44px;font-weight:700;font-size:19px;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}.brand svg{width:24px;height:24px}
 .top nav{display:flex;gap:clamp(16px,2.4vw,32px);font-size:16px}.top nav a{display:flex;align-items:center;min-height:44px;text-decoration:none;color:var(--mute)}.top nav a:hover{color:var(--ink)}
