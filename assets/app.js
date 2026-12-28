@@ -12,7 +12,7 @@ function picaxe(el) {
   const C = [['k1', 2019, 7, 'Monument Valley, UT', 1, 0], ['j2', 2021, 5, 'Page, AZ', -1, 0], ['k2', 2021, 5, 'Page, AZ', 1, 0], ['k6', 2023, 3, 'Yosemite, CA', 0, -1]];
   shell(el, 'pa', 'PicAxe: swiping through photos from June 10 in past years', '<img class="bg" src="assets/p/ui-picaxe.jpg" alt=""><span class="n del"></span><div class="deck">' + C.map(([f, y, a, w]) => '<div class="card"><img src="assets/p/' + f + '.jpg" alt=""><b>Jun 10, ' + y + '</b><i>' + w + '</i><em>' + a + ' years ago</em></div>').reverse().join('') + '</div><span class="n done"></span><span class="n left"></span><div class="bar"><b></b></div><div class="tap"></div><img class="sheet" src="assets/p/picaxe-albums.jpg" alt="">');
   const cards = $$('.card', el).reverse(), del = $('.del', el), done = $('.done', el), left = $('.left', el), bar = $('.bar b', el), tap = $('.tap', el), sheet = $('.sheet', el), TX = [83, 19, 83, 50];
-  return { len: 4, draw(t) {
+  return { still: [.2, .5, .5, .95], len: 4, draw(t) {
     let gone = 0, d = 0;
     cards.forEach((c, i) => { const g = ease(seg(t, i + .38, i + .82)), up = i === 3, before = i ? ease(seg(t, i - .62, i - .18)) : 1, [, , , , x] = C[i]; if (g > .6 && !up) { gone++; if (x < 0) d++; }
       c.style.transform = 'translate(' + x * g * 135 + '%,' + (up ? -34 * g : g * 4) + '%) rotate(' + (-1.4 + x * g * 15) + 'deg) scale(' + mix(.955, 1, before) + ')'; c.style.visibility = i > Math.floor(t) + 1 && i > gone + 1 ? 'hidden' : 'visible'; });
@@ -32,7 +32,7 @@ function boardDraw(c) { let last = ''; return t => { const i = Math.min(2, Math.
 function plus5(el) {
   shell(el, 'p5', 'Plus 5: stamping a plus and locking five in a line', '<img class="bg" src="assets/p/ui-plus5.jpg" alt=""><div class="grid"></div><span class="cnt c-op"></span><span class="cnt c-me"></span><p class="msg"></p>');
   const go = boardDraw(cells($('.grid', el))), msg = $('.msg', el), a = $('.c-op', el), b = $('.c-me', el);
-  return { len: 3, draw(t) { const { n, g, line } = go(t); msg.textContent = line ? 'You win! Five in a line.' : g ? 'Tap the same square again to confirm.' : t % 1 > .55 ? '' : 'Your turn'; a.textContent = n.filter(v => v === 4).length; b.textContent = n.filter(v => v === 3).length; } };
+  return { still: [.9, .9, .95], len: 3, draw(t) { const { n, g, line } = go(t); msg.textContent = line ? 'You win! Five in a line.' : g ? 'Tap the same square again to confirm.' : t % 1 > .55 ? '' : 'Your turn'; a.textContent = n.filter(v => v === 4).length; b.textContent = n.filter(v => v === 3).length; } };
 }
 function pokekeys(el) {
   const S = [['kb-letters', 'Type like normal'], ['kb-iv', 'Check your catch'], ['kb-numbers', 'Give it a name']];

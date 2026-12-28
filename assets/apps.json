@@ -1,0 +1,45 @@
+{
+ "home": [
+  "picaxe",
+  "plus5",
+  "pokekeys"
+ ],
+ "apps": [
+  {
+   "id": "picaxe",
+   "name": "PicAxe",
+   "line": "Relive your best photos. Clear out the clutter.",
+   "store": "https://apps.apple.com/us/app/picaxe-daily-photo-cleaner/id6743636289",
+   "tint": "#eef4f1",
+   "seconds": 9,
+   "demo": "picaxe",
+   "privacyUrl": "",
+   "legal": "",
+   "custom": true
+  },
+  {
+   "id": "plus5",
+   "name": "Plus 5",
+   "line": "The strategy game where one move changes everything.",
+   "store": "https://apps.apple.com/us/app/plus-5-quick-strategy-game/id6827362224",
+   "tint": "#fbf5e4",
+   "seconds": 8.5,
+   "demo": "plus5",
+   "privacyUrl": "",
+   "legal": "",
+   "custom": true
+  },
+  {
+   "id": "pokekeys",
+   "name": "PokeKeys",
+   "line": "The keyboard that rates your Pokémon GO catches.",
+   "store": "https://apps.apple.com/us/app/pokekeys/id1335234519",
+   "tint": "#ededfa",
+   "seconds": 7,
+   "demo": "pokekeys",
+   "privacyUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdqrU9zWmx0rCnSw84zchf0EG5MLgLGIrXh-k7OvV2m1J6uag/viewform",
+   "legal": "PokéKeys is a third-party app made by fans. It isn’t affiliated with the Pokémon brand, Niantic, Pokémon GO, Nintendo or The Pokémon Company. Pokémon is a trademark of Nintendo.",
+   "custom": true
+  }
+ ]
+}
