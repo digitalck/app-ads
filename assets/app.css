@@ -20,13 +20,15 @@ footer{padding:28px clamp(18px,3vw,44px) 40px;display:flex;flex-wrap:wrap;gap:0 
 .scr{position:relative;container-type:inline-size;aspect-ratio:720/1443;border-radius:13.4% / 6.7%;overflow:hidden;background:#e9e5dc}
 .scr>*{position:absolute}.scr .bg{left:0;top:0;width:100%}
 /* PicAxe */
-.pa .deck{left:7.25%;top:23.3%;width:83.4%;aspect-ratio:600/614}
-.pa .card{position:absolute;inset:0;background:#fffefa;box-shadow:0 2.4cqw 5cqw -1cqw rgba(70,60,40,.42);font-family:Hand,cursive;color:#1f1d1a;will-change:transform}
-.pa .card img{position:absolute;left:6.2%;top:6.2%;width:88%;height:71.6%;object-fit:cover}
-.pa .card b{position:absolute;left:7.5%;top:79%;font-size:6.6cqw;line-height:1.1;font-weight:700}.pa .card i{position:absolute;left:7.5%;bottom:3.6%;font-size:3.9cqw;line-height:1;font-style:normal;color:#6f695f}.pa .card em{position:absolute;right:6.5%;top:83%;font-size:5cqw;line-height:1;font-style:normal;font-weight:600;color:#6f695f}
-.pa .n{font-family:Archivo,sans-serif;font-weight:700;line-height:1}.pa .del{left:88.4%;top:18.25%;font-size:4.05cqw;color:#a5352b}.pa .done{left:6%;top:85.3%;font-size:5.4cqw;color:#1b1b1d}.pa .done small{font-size:3.4cqw;font-weight:600;color:#605b52}.pa .left{right:6%;top:86.4%;font-size:3.3cqw;font-weight:600;color:#605b52}
-.pa .bar{left:6%;right:6%;top:89.4%;height:1.1cqw;border-radius:9px;background:#cbc5b8;overflow:hidden}.pa .bar b{display:block;height:100%;background:#3b978c;transform-origin:0 0}
-.pa .tap{width:17cqw;height:17cqw;margin:-8.5cqw;border-radius:50%;background:rgba(20,20,20,.12);opacity:0}.pa .sheet{inset:0;width:100%;height:auto;will-change:transform,opacity}
+.pa .deck{left:4.25%;top:21.65%;width:91.5%;aspect-ratio:366/420}
+.pa .card{--ink:1;position:absolute;inset:0;background:#fffefa;border-radius:.7cqw;box-shadow:0 1.6cqw 4cqw -1cqw rgba(70,60,40,.4),0 0 .5cqw rgba(70,60,40,.22);font-family:Hand,cursive;color:#2a2622;will-change:transform}
+.pa .card img{position:absolute;left:3.28%;top:2.86%;width:93.44%;height:81.43%;object-fit:cover}
+.pa .card b,.pa .card i,.pa .card em{position:absolute;line-height:1;font-style:normal;white-space:nowrap;opacity:var(--ink)}.pa .card b{left:4.7%;top:86.1%;font-size:8.1cqw;font-weight:700}.pa .card i{left:4.900%;top:93.4%;font-size:4.700cqw;font-weight:600;color:#6f6357}.pa .card em{right:4.7%;top:88%;font-size:6cqw;font-weight:600;color:#6f6357}
+.pa .tint{position:absolute;inset:0;border-radius:inherit;opacity:0;display:grid;place-items:center}.pa .tint span{font:900 9.5cqw/1.08 Archivo,sans-serif;letter-spacing:.52cqw;text-transform:uppercase;color:#fff;border:1cqw solid #fff;border-radius:2cqw;padding:1.1cqw 3.6cqw 1.1cqw 4cqw;transform:rotate(-6deg)}.pa .delete{background:rgba(214,69,69,.84)}.pa .skip{background:rgba(46,160,67,.84)}.pa .sort{background:rgba(10,111,99,.84)}
+.pa .n{font-family:Archivo,sans-serif;font-weight:700;line-height:1;display:flex;align-items:center;gap:1.7cqw;transition:opacity .2s}.pa .n svg{width:5.500cqw;height:5.500cqw}.pa .undo{left:5.6%;top:16.6%;font-size:4cqw;color:#066e63;opacity:0}.pa .del{right:5.6%;top:16.6%;font-size:4cqw;color:#b0292c;opacity:0}
+.pa .done{left:6%;top:90.3%;font-size:5.500cqw;font-weight:900;color:#1b1b1d;align-items:baseline;gap:0;white-space:pre}.pa .done small{font-size:3.500cqw;font-weight:600;color:#5e584e}.pa .left{right:6%;top:91.35%;font-size:3.250cqw;font-weight:600;color:#5e584e}
+.pa .bar{left:6%;right:6%;top:94.45%;height:1.250cqw;display:flex;gap:.75cqw}.pa .bar b{flex:1;border-radius:9px;background:#cbc4b6}.pa .bar .did{background:#0e9f8e}.pa .bar .now{background:#17171a}
+.pa .isle{left:35.7%;top:1.600%;width:28.600%;height:4.200%;border-radius:99px;background:#000}.pa .sheet{inset:0;width:100%;height:auto;opacity:0;will-change:transform,opacity}
 /* Plus 5 */
 .p5{--me:#be8c00;--op:#00c3d0}.p5 .scr{background:#fff}.p5 .grid{left:4.15%;top:26.2%;width:91.7%;aspect-ratio:1;display:grid;grid-template-columns:repeat(5,1fr);gap:1.6%}
 .cell{position:relative;border-radius:11%;background:#e8e8ea;transition:background .3s;display:grid;place-items:center}.cell svg{width:46%;height:46%;opacity:0;transform:scale(.3);transition:opacity .2s,transform .35s cubic-bezier(.3,1.7,.5,1)}
